@@ -1,0 +1,9 @@
+"m_structure","g_structure","support","design_id","s_m","s_g","dgp","true_nuisance_correlation"
+"sparse","sparse","Shared/nested",1,3,3,"sparse m, sparse g",1
+"dense","sparse","Shared/nested",2,30,3,"dense m, sparse g",0.316227766016838
+"sparse","dense","Shared/nested",3,3,30,"sparse m, dense g",0.316227766016838
+"dense","dense","Shared/nested",4,30,30,"dense m, dense g",1
+"sparse","sparse","Disjoint",5,3,3,"sparse m, sparse g",0
+"dense","sparse","Disjoint",6,30,3,"dense m, sparse g",0
+"sparse","dense","Disjoint",7,3,30,"sparse m, dense g",0
+"dense","dense","Disjoint",8,30,30,"dense m, dense g",0
